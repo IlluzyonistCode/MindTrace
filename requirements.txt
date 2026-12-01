@@ -1,0 +1,9 @@
+pandas
+numpy
+rich
+plotext
+scikit-learn
+matplotlib
+transformers
+torch
+openai-whisper
